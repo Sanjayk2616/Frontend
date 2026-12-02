@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box ;
+        }
+        header {
+            background: white;
+            color: black;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            transition: all 0.3s;
+            padding: 20px;
+        }
+
+        nav a {
+            padding: 15px;
+            background: transparent;
+            color: black;
+            text-decoration-line: none;
+        }
+
+        nav a:hover {
+            background: lightgray;
+        }
+
+        .s1 {
+            background-image: url(https://www.w3schools.com/w3images/architect.jpg);
+            height: 100vh;
+            background-repeat: no-repeat;
+            margin: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: whitesmoke;
+        }
+
+        .s1 span {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6));
+            padding: 10px;
+        }
+
+        .s2{
+            margin: 30px 15px;
+        }
+
+        .parent {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            color: white;
+            gap: 18px;
+        }
+
+        
+
+        .c1 {
+            background-image: url(https://www.w3schools.com/w3images/house5.jpg);
+            background-size: 100%;
+            background-repeat: no-repeat;
+            width: 100%;
+            height: 50vh;
+        }
+
+        .c2 {
+            background-image: url(https://www.w3schools.com/w3images/house2.jpg);
+            background-repeat: no-repeat;
+            background-size: 100%;
+            width: 100%;
+            height: 50vh;
+        }
+
+        .c3 {
+            background-image: url(https://www.w3schools.com/w3images/house3.jpg);
+            background-repeat: no-repeat;
+            background-size: 100%;
+            width: 100%;
+            height: 50vh;
+        }
+
+        .c4 {
+            background-image: url(https://www.w3schools.com/w3images/house4.jpg);
+            background-repeat: no-repeat;
+            background-size: 100%;
+            width: 100%;
+            height: 50vh;
+        }
+
+        .c1 p,
+        .c2 p,
+        .c3 p,
+        .c4 p {
+            background: black;
+            width: 30%;
+            padding: 3px;
+            text-align: center;
+            display: flex;
+            justify-content: stretch;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <div>
+            <h1>BR Architects</h1>
+        </div>
+        <nav>
+            <a href="">Projects</a>
+            <a href="">About</a>
+            <a href="">Contact</a>
+        </nav>
+    </header>
+    <section class="s1">
+        <h1><span>BR</span> Architects</h1>
+    </section>
+    <section class="s2">
+        <h1>Projects</h1>
+        <div class="parent">
+            <div class="c1">
+                <p>Summer House</p>
+            </div>
+            <div class="c2">
+                <p>Brick House</p>
+            </div>
+            <div class="c3">
+                <p>Renovated</p>
+            </div>
+            <div class="c4">
+                <p>Barn House</p>
+            </div>
+        </div>
+    </section>
+    <section class="s3">
+        <h1>About</h1>
+        <div class="container">
+            <div class="card1"></div>
+            <div class="card2"></div>
+            <div class="card3"></div>
+            <div class="card4"></div>
+        </div>
+    </section>
+</body>
+
+</html>
