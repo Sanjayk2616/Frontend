@@ -6,11 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <style>
-        *{
+        * {
             margin: 0;
             padding: 0;
-            box-sizing: border-box ;
+            box-sizing: border-box;
         }
+
+        body {
+            font-family: Verdana, sans-serif;
+        }
+
         header {
             background: white;
             color: black;
@@ -38,6 +43,8 @@
             background-image: url(https://www.w3schools.com/w3images/architect.jpg);
             height: 100vh;
             background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
             margin: 15px;
             display: flex;
             align-items: center;
@@ -46,12 +53,16 @@
         }
 
         .s1 span {
-            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6));
+            background: linear-gradient(rgba(0, 0, 0, 0.7));
             padding: 10px;
         }
 
-        .s2{
+        .s2 {
             margin: 30px 15px;
+        }
+
+        .s2 h1 {
+            padding-bottom: 15px;
         }
 
         .parent {
@@ -61,38 +72,33 @@
             gap: 18px;
         }
 
-        
+
+
+        .c1,
+        .c2,
+        .c3,
+        .c4 {
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-position: center;
+            width: 100%;
+            height: 250px;
+        }
 
         .c1 {
             background-image: url(https://www.w3schools.com/w3images/house5.jpg);
-            background-size: 100%;
-            background-repeat: no-repeat;
-            width: 100%;
-            height: 50vh;
         }
 
         .c2 {
             background-image: url(https://www.w3schools.com/w3images/house2.jpg);
-            background-repeat: no-repeat;
-            background-size: 100%;
-            width: 100%;
-            height: 50vh;
         }
 
         .c3 {
             background-image: url(https://www.w3schools.com/w3images/house3.jpg);
-            background-repeat: no-repeat;
-            background-size: 100%;
-            width: 100%;
-            height: 50vh;
         }
 
         .c4 {
             background-image: url(https://www.w3schools.com/w3images/house4.jpg);
-            background-repeat: no-repeat;
-            background-size: 100%;
-            width: 100%;
-            height: 50vh;
         }
 
         .c1 p,
@@ -103,8 +109,97 @@
             width: 30%;
             padding: 3px;
             text-align: center;
-            display: flex;
-            justify-content: stretch;
+        }
+
+        #h {
+            padding-left: 16px;
+        }
+
+
+        .s3 {
+            margin: 40px 15px;
+        }
+
+        .s3 h1 {
+            padding-bottom: 15px;
+        }
+
+        .container {
+            background: white;
+            color: black;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 20px;
+        }
+
+        .card {
+            width: 100%;
+            line-height: 1.7;
+            padding: 20px;
+        }
+
+        .card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .card h3 {
+            color: gray;
+        }
+
+        .card p {
+            padding-bottom: 10px;
+        }
+
+        .card button {
+            border: none;
+            background: lightgrey;
+            color: black;
+            padding: 10px;
+            width: 100%;
+            text-align: center;
+            font-size: 1rem;
+        }
+
+        .s4 {
+            margin: 40px 15px;
+        }
+
+        .s4 h1 {
+            padding-bottom: 15px;
+        }
+
+        .s4 p {
+            padding-bottom: 15px;
+        }
+        .s4 input{
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            color: grey;
+            border: 1px solid lightgray;
+        }
+        .s4 button{
+            border: none;
+            background: black;
+            color: white;
+            padding: 12px 24px;
+            transition: all 0.3s;
+        }
+        .s4 button:hover{
+            background: lightgrey;
+            color: black;
+        }
+        .s5 img {
+            width: 100%;
+        }
+
+        footer {
+            padding: 2% 4%;
+            text-align: center;
+            background: black;
+            color: white;
         }
     </style>
 </head>
@@ -141,14 +236,57 @@
         </div>
     </section>
     <section class="s3">
-        <h1>About</h1>
+        <h1 id="h">About</h1>
         <div class="container">
-            <div class="card1"></div>
-            <div class="card2"></div>
-            <div class="card3"></div>
-            <div class="card4"></div>
+            <div class="card">
+                <img src="https://www.w3schools.com/w3images/team2.jpg" alt="">
+                <h1>John Doe</h1>
+                <h3>CEO & Founder</h3>
+                <p>Phasellus eget enim eu lectus faucibus vestibulum.</p>
+                <button>Contact</button>
+            </div>
+            <div class="card">
+                <img src="https://www.w3schools.com/w3images/team1.jpg" alt="">
+                <h1>Jane Doe</h1>
+                <h3>Architect</h3>
+                <p>Phasellus eget enim eu lectus faucibus vestibulum.</p>
+                <button>Contact</button>
+            </div>
+            <div class="card">
+                <img src="https://www.w3schools.com/w3images/team3.jpg" alt="">
+                <h1>Mike Ross</h1>
+                <h3>Architect</h3>
+                <p>Phasellus eget enim eu lectus faucibus vestibulum.</p>
+                <button>Contact</button>
+            </div>
+            <div class="card">
+                <img src="https://www.w3schools.com/w3images/team4.jpg" alt="">
+                <h1>Dan Star</h1>
+                <h3>Architect</h3>
+                <p>Phasellus eget enim eu lectus faucibus vestibulum.</p>
+                <button>Contact</button>
+            </div>
         </div>
     </section>
+
+    <section class="s4">
+
+        <h1>Contact</h1>
+        <p>Let's get in touch and talk about your next project.</p>
+        <form action="">
+            <input placeholder="Name" type="text"><br>
+            <input placeholder="Email" type="email"><br>
+            <input placeholder="Subject" type="text"><br>
+            <input placeholder="Comment" type="text"><br>
+            <button>Send Message</button>
+        </form>
+    </section>
+    <section class="s5">
+        <img src="https://www.w3schools.com/w3css/map.jpg" alt="">
+    </section>
+    <footer>
+        <p>Powered by w3.css</p>
+    </footer>
 </body>
 
 </html>
