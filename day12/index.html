@@ -81,6 +81,38 @@
         .footerparent:hover {
             background: lightgrey;
         }
+
+        @media screen and (width < 900px){
+            .s1,footer{
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+            .s2 img{
+                width: 200px;
+            }
+        }
+
+        @media screen and (width < 600px){
+            .s1,footer{
+                grid-template-columns: 1fr 1fr;
+            }
+            .s2 img{
+                width: 200px;
+            }
+        }
+
+        @media screen and (width < 430px){
+            .s1,footer{
+                grid-template-columns: 1fr;
+            }
+            .s2 img{
+                width: 200px;
+            }
+            html{
+                font-size: 12px;
+            }
+        }
+
+
     </style>
 </head>
 
