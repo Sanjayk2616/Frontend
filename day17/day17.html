@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= , initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 
+    static webpages
+    html
+    css
+    bootstrap
+
+    dynamic webpages
+    js
+    react
+    ex:addtocart,search,sorting,signup,validations,api calling(crud)
+
+    javascript
+    it is a interpretted programming language that is used to create dynamic and interactive web pages
+
+
+    how to insert javascript
+    1)inline
+        <button onclick="console.log('hello js from inline')">click</button>
+    
+    2)internal
+        <script>
+            console.log("hello from internal")
+        </script>
+
+    3)external
+        demo.js
+        <script src="demo.js"></script>
+
+    variables
+    variables are used to store the values and are defined with var,let,const followed by value
+    1)variable declaration
+      allocating memory to the variable
+      var  dec;
+    
+    2)undefined
+      a variable without a value
+
+    3)assignment
+      memory allocation is on one line and value assigning on another line
+      var as;
+      as = 20;
+      console.log(as)
+
+    4)intialization
+      memory allocation and value assigning on same line
+      var a = 10
+
+    5)not defined
+      when we log undeclared variable
+
+    6)hoisting
+      hoisting is a  behaviour where the declaration of a variables and functions are moved to top even before the execution
+
+
+    datatypes
+    1)primitive datatypes
+      a)which can store single value
+      b)which are immutable
+      c)which store in stack
+
+      1)string
+        it is immutable
+
+    2)non-primitive datatypes
+      a)which can store multiple values
+      b)which are mutable
+      c)which stores in heap memory
+
+
+    -->
+    <button onclick="console.log('hello js from inline')">click</button>
+
+    <script>
+        console.log("hello from internal")
+        var a = 1
+        let b = 2
+        const c = 3
+        console.log(a,b,c)
+
+        var str = "hello world"
+        str[0] = 'z'
+        console.log(str)
+        console.log(str[0])
+
+        var num = 1
+        var num1 = -10
+        var num2 = -10.7
+        console.log(num,num1,num2)
+
+        var ispremium = true
+        var isactive = false
+        console.log(ispremium,isactive)
+
+        console.log(d)
+        var d; 
+        console.log(d+1)//nan
+
+        var emp1 = null
+        console.log(emp1+1)//1
+
+        let arr = ['html','css','python']
+        arr[2] = 'javascript'
+        console.log(arr)
+
+        let obj = {name:'john',age:'25'}
+        console.log(obj)
+        //dot notation
+        console.log(obj.name)
+        //square notation
+        console.log(obj['age'])
+
+        function greet(){
+            console.log("welcome to js class")
+        }
+        greet()
+    </script>
+
+    <script src="demo.js"></script>
+
+</body>
+</html>
