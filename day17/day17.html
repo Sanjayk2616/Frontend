@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width= , initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width= , initial-scale=1.0">
+  <title>Document</title>
 </head>
+
 <body>
-    <!-- 
+  <!-- 
     static webpages
     html
     css
@@ -67,63 +69,121 @@
       c)which store in stack
 
       1)string
-        it is immutable
+        it is collection of characters that are enlosed in single or double quotes or ``
+        var str='hello world'
+        var str=`hello world`
+        var str="hello world"
+        console.log(str)
+
+        how string is a immutable
+        
+        var str = "hello world"
+        str[0] = 'z'
+        console.log(str)//hello world
+        console.log(str[0])//h
+
+      2)number
+        var num=1
+        var num1=-10
+        var num2=-10.7
+        console.log(num,num1,num2)
+
+      3)boolean - true or false
+        var isadmin=false
+        var ismentor=true
+        var isstudent=false
+        var ispremium=true
+        var isactive=true
+
+      4)undefined
+        when a variable doen't have a value
+        
+      5)null
+        it is intentional absence of value
 
     2)non-primitive datatypes
       a)which can store multiple values
       b)which are mutable
       c)which stores in heap memory
 
+    1)array
+      it is used to store the multiple items in a single varaible and can be 
+      accessing using numbered indexing
+      let arr=['html','css','python']
+      arr[2]='javascript'
+      console.log(arr)
+
+    2)object
+      it is used to store the multiple values in a key value pairs and 
+      can be accessed using named indexing
+      let obj={
+      name:'john',
+      age:25
+      }
+      console.log(obj)
+      //dot notation
+      console.log(obj.name)
+      //square notation
+      console.log(obj['age'])
+
+    3)functions
+      reusable block of code
+      function greet(){
+      console.log('welcome to the js class')
+      }
+      greet()
+
 
     -->
-    <button onclick="console.log('hello js from inline')">click</button>
+  <button onclick="console.log('hello js from inline')">click</button>
 
-    <script>
-        console.log("hello from internal")
-        var a = 1
-        let b = 2
-        const c = 3
-        console.log(a,b,c)
+  <script>
+    console.log("hello from internal")
+    var a = 1
+    let b = 2
+    const c = 3
+    console.log(a, b, c)
 
-        var str = "hello world"
-        str[0] = 'z'
-        console.log(str)
-        console.log(str[0])
+    var str = "hello world"
+    str[0] = 'z'
+    console.log(str)
+    console.log(str[0])
 
-        var num = 1
-        var num1 = -10
-        var num2 = -10.7
-        console.log(num,num1,num2)
+    var num = 1
+    var num1 = -10
+    var num2 = -10.7
+    console.log(num, num1, num2)
 
-        var ispremium = true
-        var isactive = false
-        console.log(ispremium,isactive)
+    var ispremium = true
+    var isactive = false
+    console.log(ispremium, isactive)
 
-        console.log(d)
-        var d; 
-        console.log(d+1)//nan
+    console.log(d)
+    var d;
+    console.log(d + 1)//nan
 
-        var emp1 = null
-        console.log(emp1+1)//1
+    var emp1 = null
+    console.log(emp1 + 1)//1
 
-        let arr = ['html','css','python']
-        arr[2] = 'javascript'
-        console.log(arr)
+    let arr = ['html', 'css', 'python']
+    arr[2] = 'javascript'
+    console.log(arr)
 
-        let obj = {name:'john',age:'25'}
-        console.log(obj)
-        //dot notation
-        console.log(obj.name)
-        //square notation
-        console.log(obj['age'])
+    let obj = { name: 'john', age: '25' }
+    console.log(obj)
+    //dot notation
+    console.log(obj.name)
+    //square notation
+    console.log(obj['age'])
 
-        function greet(){
-            console.log("welcome to js class")
-        }
-        greet()
-    </script>
+    function greet() {
+      console.log("welcome to js class")
+    }
+    greet()
+  </script>
 
-    <script src="demo.js"></script>
+  <script src="demo.js"></script>
 
 </body>
+
 </html>
