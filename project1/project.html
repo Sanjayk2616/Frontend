@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <title>Document</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+
+
+        header {
+            background: white;
+            color: black;
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr;
+            padding: 15px 80px;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000; 
+        }
+
+        header h1 {
+            font-size: 30px;
+            font-weight: 900;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+        }
+
+        nav a {
+            color: black;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: blueviolet;
+        }
+
+        .b {
+            display: flex;
+            justify-content: end;
+            align-items: center;
+        }
+
+        .b a {
+            background-color: blueviolet;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        .b a:hover {
+            background-color: black;
+        }
+
+        header i {
+            font-size: 18px;
+            margin-right: 20px;
+        }
+
+
+
+
+        .s1 {
+            width: 100%;
+            overflow: hidden;
+        }
+
+        .s1 img {
+            width: 100%;
+            height: 650px;
+            object-fit: cover;
+            display: block;
+        }
+
+
+        .s2 {
+            background-color: white;
+            text-align: center;
+            width: 100%;
+            padding: 80px 60px;
+        }
+
+        .content h3 {
+            color: grey;
+            font-size: 16px;
+            letter-spacing: 3px;
+            margin-bottom: 15px;
+        }
+
+        .content h1 {
+            font-size: 42px;
+            line-height: 1.3;
+            margin-bottom: 15px;
+
+        }
+
+        .content h1 span {
+            color: blueviolet;
+        }
+
+        .content p {
+            font-size: 17px;
+            color: grey;
+            line-height: 1.8;
+        }
+
+        .img {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            margin-top: 45px;
+            gap: 20px;
+        }
+
+        .img img {
+            width: 100%;
+            height: 100%;
+            transition: all 0.3s;
+        }
+
+        
+        .s3 {
+            background: white;
+            color: black;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            padding: 200px 250px;
+            gap: 10px;
+        }
+
+        .c {
+            display: grid;
+            grid-template-columns: 0.1fr 1fr;
+            padding: 30px;
+            line-height: 30px;
+            font-size: 1.2rem;
+            gap: 15px;
+        }
+
+        .c i {
+            color: blueviolet;
+            font-size: 1.5rem;
+        }
+
+        .c p {
+            color: grey;
+        }
+
+        .d {
+            text-align: left;
+        }
+
+        #m {
+            color: grey;
+            padding-left: 50px;
+            line-height: 70px;
+        }
+
+        #s {
+            padding-left: 50px;
+            font-size: 3.2rem;
+            padding-bottom: 50px;
+        }
+
+        .s4 {
+            background: white;
+            color: black;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            padding: 100px 200px;
+            gap: 10px;
+        }
+
+        .s4 img {
+            width: 30vw;
+        }
+
+        .c1 {
+            display: grid;
+            grid-template-columns: 1fr;
+            padding: 30px;
+            line-height: 30px;
+            font-size: 1.2rem;
+            gap: 15px;
+        }
+
+        .c1 p {
+            color: grey;
+        }
+
+        #k {
+            color: grey;
+            padding-left: 30px;
+            line-height: 70px;
+        }
+
+        #l {
+            padding-left: 30px;
+            font-size: 3.2rem;
+            padding-bottom: 50px;
+        }
+
+        .s5 {
+            background-color: white;
+            color: black;
+            padding: 150px 300px;
+            font-size: 1.2rem;
+            gap: 15px;
+            width: 100%;
+            letter-spacing: 2px;
+            word-spacing: 3.5px;
+        }
+
+        .s5 iframe {
+            width: 1000px;
+            height: 800px;
+        }
+
+        #h {
+            color: grey;
+            font-weight: 900;
+            line-height: 30px;
+            font-size: 1rem;
+        }
+
+        #y {
+            color: blueviolet;
+            font-weight: 900;
+            line-height: 50px;
+        }
+
+        #q {
+            color: black;
+            font-weight: 900;
+            line-height: 50px;
+        }
+
+        .s5 p {
+            margin-top: 20px;
+            margin-bottom: 30px;
+            color: grey;
+        }
+
+        .s6 {
+            background: rgb(46, 46, 46);
+            color: white;
+            text-align: center;
+        }
+
+        #a {
+            color: gray;
+            padding: 20px;
+            padding-top: 130px;
+            font-size: 1rem;
+        }
+
+        #c {
+            font-size: 3rem;
+            font-weight: 900;
+
+        }
+
+        .items {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            justify-items: center;
+            align-items: center;
+            padding: 50px 100px;
+            gap: 40px;
+        }
+
+        .items img {
+            width: 100%;
+            height: 350px;
+            margin-top: 20px;
+        }
+
+        .s6 button {
+            color: white;
+            background: transparent;
+            border: 2px solid white;
+            padding: 10px 26px;
+            margin-bottom: 100px;
+            border-radius: 50px;
+            font-weight: 900;
+        }
+
+        .s7 {
+            background: white;
+            color: black;
+            text-align: center;
+            padding-top: 70px;
+        }
+
+        .s7 h1 {
+            color: rgb(46, 46, 46);
+            font-size: 3.2rem;
+            font-weight: 900;
+            margin-top: 70px;
+            line-height: 1.2;
+            margin-bottom: 40px;
+        }
+
+        .cust {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            margin-top: 30px ;
+            padding: 0 25%;
+        }
+
+        .cust img {
+            height: 100px;
+            width: 100px;
+            border-radius: 50px;
+        }
+
+        .cust i {
+            color: grey;
+            font-size: 22px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        #i{
+            padding-left: 215px;
+        }
+
+        .cust i:hover {
+            color: blueviolet;
+        }
+
+        .s7 p {
+            color: gray;
+            font-size: 1rem;
+            line-height: 28px;
+            padding-bottom: 20px;
+        }
+
+        .s7 h3 {
+            color: blueviolet;
+            padding-bottom: 20px;
+            font-weight: 700;
+            font-size: 17px;
+        }
+
+        #n {
+            color: grey;
+            font-size: 18px;
+        }
+
+        .brand {
+            background: blueviolet;
+            padding: 45px 60px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 35px;
+        }
+
+        .brand i {
+            font-size: 1.3rem;
+            color: white;
+        }
+
+        footer {
+            background: rgb(46, 46, 46);
+            color: white;
+        }
+
+        .f1 {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            padding: 80px 120px;
+            gap: 80px;
+        }
+
+        .fc1 h2 {
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .fc1 p {
+            color: grey;
+            font-size: 15px;
+            line-height: 28px;
+            margin-bottom: 25px;
+        }
+
+        .icons {
+            display: flex;
+            gap: 20px;
+        }
+
+        .icons i {
+            font-size: 25px;
+            color: white;
+            transition: 0.3s;
+        }
+
+        .icons i:hover {
+            color: grey;
+        }
+
+        .fc2 h4 {
+            font-size: 16px;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+
+        .fc2 a {
+            display: inline-block;
+            color: grey;
+            text-decoration: none;
+            font-size: 15px;
+            margin-bottom: 12px;
+            transition: 0.3s;
+        }
+
+        .fc2 a:hover {
+            color: white;
+        }
+
+        .f2 {
+            border-top: 1px solid rgb(75, 75, 75);
+            text-align: center;
+            padding: 25px;
+            color: grey;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Jevelin</h1>
+        <div>
+            <nav>
+                <a href="">Home</a>
+                <a href="">Gallery</a>
+                <a href="">Features</a>
+                <a href="">Reviews</a>
+                <a href="">Shop</a>
+            </nav>
+        </div>
+        <div class="b">
+            <i class="fa-brands fa-opencart"></i>
+            <a href="">Buy Now</a>
+        </div>
+    </header>
+
+    <section class="s1">
+        <img src="https://i0.wp.com/cdn.dtmg.xyz/uploads/2022/11/Apple-Watch-Series-8-and-Galaxy-Watch-5.jpg?resize=1200%2C720&ssl=1"
+            alt="">
+    </section>
+
+    <section class="s2">
+        <div class="content">
+            <h3>ABOUT OUR WATCHES</h3>
+            <h1><span>New, Improved</span> Design <br> and Performance</h1>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris vitae <br> odales lectus, non ultrices
+                nisi. In varius, leo non gravida.</p>
+        </div>
+        <div class="img">
+            <div> <img
+                    src="https://img.magnific.com/free-vector/digital-device-mockup_53876-90959.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt=""></div>
+            <div> <img
+                    src="https://img.magnific.com/free-vector/digital-device-mockup_53876-90959.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt=""></div>
+            <div> <img
+                    src="https://img.magnific.com/free-vector/digital-device-mockup_53876-90959.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt=""></div>
+        </div>
+    </section>
+
+    <section class="s3">
+        <div data-aos="flip-down">
+            <img src="https://jevelin.shufflehound.com/single-product/wp-content/uploads/sites/29/2018/03/Replace-screen-inside-this-SO3-1.jpg"
+                alt="">
+        </div>
+        <div>
+            <b>
+                <h3 id="m">MEET WITH OUR</h3>
+            </b>
+            <b>
+                <h1 id="s">Splendid Features</h1>
+            </b>
+            <div class="c">
+                <div>
+                    <i class="fa-solid fa-microphone-lines"></i>
+                </div>
+                <div class="d">
+                    <h3>Voice Recoginition</h3>
+                    <p>Lorem ipsum dolor sit amet, con <br> sectetur adipiscing elit. Mauris</p>
+                </div>
+            </div>
+            <div class="c">
+                <div>
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                </div>
+                <div class="d">
+                    <h3>Connect with your phone</h3>
+                    <p>Lorem ipsum dolor sit amet, con <br> sectetur adipiscing elit. Mauris</p>
+                </div>
+            </div>
+            <div class="c">
+                <div>
+                    <i class="fa-solid fa-wifi"></i>
+                </div>
+                <div class="d">
+                    <h3>Any task at hand</h3>
+                    <p>Lorem ipsum dolor sit amet, con <br> sectetur adipiscing elit. Mauris</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="s4">
+        <div>
+            <h3 id="k">NOW UPGRADED FOR</h3>
+            <h1 id="l">Best Experience</h1>
+            <div class="c1">
+                <h3>+ Increased storage</h3>
+                <p>Lorem ipsum dolor sit amet, con <br> sectetur adipiscing elit. Mauris</p>
+            </div>
+            <div class="c1">
+                <h3>+ Battery Life</h3>
+                <p>Lorem ipsum dolor sit amet, con <br> sectetur adipiscing elit. Mauris</p>
+            </div>
+            <div class="c1">
+                <h3>+ Display Service</h3>
+                <p>Lorem ipsum dolor sit amet, con <br> sectetur adipiscing elit. Mauris</p>
+            </div>
+        </div>
+        <div data-aos="flip-down" class="img">
+            <img src=" https://jevelin.shufflehound.com/single-product/wp-content/uploads/sites/29/2018/03/Group-811211112-copy-71-1.jpg"
+                alt="">
+        </div>
+    </section>
+    <section class="s5">
+        <h3 id="h">HOW IT WORKS</h3>
+        <h1 id="y"><span>See for yourself.</span></h1>
+        <h1 id="q">Quick video introduction</h1>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Mauris vitae <br> odales lectus, non ultrices nisi.
+            In varius, leo non gravida.</p>
+        <div>
+            <iframe width="560" height="315" src="https://www.youtube.com/embed/g4n2yVPnQzs?si=xeEuWi-TUOFWbqKJ"
+                title="YouTube video player" frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+    </section>
+    <section class="s6">
+        <h3 id="a">ADJUSTABLE STRAPS</h3>
+        <h1 id="c">Choose the best</h1>
+        <h1 id="c">color for your activity</h1>
+        <div class="items">
+            <div data-aos="flip-right"> <img
+                    src="https://img.magnific.com/free-vector/digital-device-mockup_53876-90959.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt=""></div>
+            <div data-aos="flip-right"> <img
+                    src="https://img.magnific.com/free-vector/digital-device-mockup_53876-90959.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt=""></div>
+            <div data-aos="flip-right"> <img
+                    src="https://img.magnific.com/free-vector/digital-device-mockup_53876-90959.jpg?semt=ais_hybrid&w=740&q=80"
+                    alt=""></div>
+        </div>
+        <button>SEE MORE</button>
+    </section>
+    <section class="s7">
+        <h1>What our <br> customers say</h1>
+        <div class="cust">
+            <i id="i" class="fa-solid fa-chevron-left"></i>
+            <div><img
+                    src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfmdjwsiY4tU0ka_gMzqrgcSOVzl1QvD5TOZ_G6ga1Pw&s=10"
+                    alt=""></div>
+            <i class="fa-solid fa-chevron-right"></i>
+        </div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Qua <br> si ea ullam iure illum, earum cupiditate
+            officia in sit doloremque <br> optio facilis sunt, facere repudiandae dicta, quaerat amet autem <br>
+            molestiae culpa?</p>
+        <h3>Maggie Wilson</h3>
+        <p id="n">99</p>
+        <div class="brand">
+            <i class="fa-brands fa-youtube"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+    </section>
+    <footer>
+        <div class="f1">
+            <div class="fc1">
+                <h2>Jevelin</h2>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nam at</p>
+                <div class="icons">
+                    <a href="#"><i class="fa-brands fa-cc-visa"></i></a>
+                    <a href="#"><i class="fa-brands fa-cc-paypal"></i></a>
+                    <a href="#"><i class="fa-brands fa-cc-mastercard"></i></a>
+                    <a href="#"><i class="fa-brands fa-cc-amex"></i></a>
+                    <a href="#"><i class="fa-brands fa-cc-jcb"></i></a>
+                </div>
+            </div>
+            <div class="fc2">
+                <h4>BEST EXPERIENCE</h4>
+                <a href="#">FAQ</a><br>
+                <a href="#">Shipment</a><br>
+                <a href="#">Returns</a><br>
+                <a href="#">Gift Cards</a><br>
+                <a href="#">Policies</a>
+            </div>
+            <div class="fc2">
+                <h4>COMPANY</h4>
+                <a href="#">About Us</a><br>
+                <a href="#">Press</a><br>
+                <a href="#">Offices</a><br>
+                <a href="#">Affiliates</a><br>
+                <a href="#">Giveaway</a>
+            </div>
+        </div>
+        <div class="f2">
+            <p>Copyright © 2018 JevelinTheme - Theme by Shufflehound</p>
+        </div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init();</script>
+</body>
+
+</html>
