@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Details  </title>
+</head>
+<body>
+    <div id="details"></div>
+    <div id="marks"></div>
+    <div id="numtype"></div>
+    <script>
+        // task1
+        let name = prompt("Enter your name: ")
+        let age = +prompt("Enter your age: ")
+        let city = prompt("Enter your city: ")
+        console.log(name)
+        console.log(age)
+        console.log(city)
+
+        let a = document.getElementById("details")
+        a.innerHTML = `My name is ${name}. I'm ${age} year's old and currently living in ${city}`
+        a.style.background = "maroon"
+        a.style.color = 'beige'
+        a.style.padding = '20px'
+    </script>
+
+    <script>
+        // task 2
+        let marks = +prompt("Enter your marks: ")
+        let grade;
+        console.log(marks)
+        if(marks > 70 && marks <= 100){
+            console.log("A grade")
+            grade = 'A'
+        }
+        else if(marks > 35 && marks <= 70){
+            console.log("B grade")
+            grade  = 'B'
+        }
+        else if(marks < 35){
+            console.log("F grade")
+            grade = 'F'
+        }
+        else{
+            console.log("No marks")
+        }
+        let m = document.getElementById("marks")
+        m.innerHTML = `My marks are ${marks} and My grade is ${grade}`
+        m.style.background = 'gray'
+        m.style.color = 'white'
+        m.style.padding = "25px"
+    </script>
+
+    <script>
+        // task 3
+        let num = +prompt("Enter your number: ")
+        let type;
+        if(num%2 == 0){
+            console.log("It is a even number")
+            type = 'even'
+        }
+        else{
+            console.log("It is a odd number")
+            type = 'odd'
+        }
+        let o = document.getElementById("numtype")
+        o.innerHTML = `It is ${type} number`
+        o.style.background = 'blue'
+        o.style.color = 'yellow'
+        o.style.padding = "30px"
+    </script>
+
+    <script>
+        // task 4
+        for(let i=1;i<=50;i++){
+            console.log(i)
+        }
+
+        for(let j=0;j<= 50;j+=2){
+            console.log(j)
+        }
+
+        for(let k=1;k<=50;k+=2){
+            console.log(k)
+        }
+
+        for(let m=5;m<=50;m+=5){
+            console.log(m)
+        }
+
+        for(let r=100;r>=1;r--){
+            console.log(r)
+        }
+    </script>
+    <script>
+        // task5
+        let i = 1;
+        while(i <= 20){
+            console.log(i)
+            i++
+        }
+    </script>
+</body>
+</html>
