@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="title">hello world</h1>
+    <div id="grading"></div>
+    
+    <script>
+
+            // let inp1 = prompt("enter a num: ")
+            // let inp2 = prompt("enter a num")
+            // console.log(inp1,inp2)
+            // let inp1 = Number(prompt("enter a num: "))
+            // let inp2 = +prompt("enter a num")
+            // console.log(inp1+inp2)
+
+            // let student = false
+            // let mentor = true
+            // if(mentor){
+            //     console.log("Access Granted")
+            // }
+            // if(student){
+            //     console.log("Access granted for the portal")
+            // }
+            // else{
+            //     console.log("Access denied")
+            // }
+
+            let name = prompt("Enter your name")
+            let marks = +prompt("Enter your marks")
+            let grade;
+
+            if(marks>75 && marks<100){
+                grade = "A grade"
+            }
+            else if(marks>35){
+                grade = "B grade"
+            }
+            else{
+                grade = "F grade"
+            }
+            console.log(grade,marks,name)
+            console.log(`hello ${name} for your ${marks} marks the grade is ${grade}`)
+
+            let a = document.getElementById('title')
+            a.innerHTML = "welcome to webpage"
+            a.style.color = 'beige'
+            a.style.background = 'maroon'
+            a.style.padding = '20px'
+            console.log(a)
+
+            let b = document.getElementById('grading')
+            b.innerHTML = `hello ${name} for your ${marks} marks the grade is ${grade}`
+            b.style.color = 'beige'
+            b.style.background = 'maroon'
+            b.style.padding = '20px'
+
+            for(let i = 1;i <= 10; i++){
+                console.log(i)
+            }
+
+            let j = 10
+            while(j<=20){
+                console.log(j)
+                j++
+            }
+
+
+    </script>
+</body>
+
+</html>
