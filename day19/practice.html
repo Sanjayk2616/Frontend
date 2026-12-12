@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            gap: 30px;
+        }
+
+        #container>div {
+            padding: 20px;
+            background: rgb(191, 193, 192);
+            color: rgb(56, 56, 55);
+        }
+    </style>
+</head>
+
+<body>
+    <div id="container"></div>
+    <script>
+        //task 6
+        i = 1
+        do {
+            console.log(i)
+            i++;
+        } while (i <= 10);
+
+        //task7
+        let skills = ["HTML", "CSS", "JavaScript", "React"];
+        for (i in skills) {
+            console.log(i)
+        }
+        for (i of skills) {
+            console.log(i)
+        }
+
+        let details = [
+            { name: 'Ajay', course: "PFS" },
+            { name: 'Varun', course: "MERN STACK" },
+            { name: 'Karthik', course: "DATA SCIENCE" },
+            { name: 'Kiran', course: "DA" },
+            { name: 'Rahul', course: "JAVA" }
+        ]
+        for (k in details) {
+            console.log(k)
+            console.log(details[k])
+        }
+
+        //task8
+        for (let x = 1; x <= 20; x++) {
+            if (x == 15) {
+                break
+            }
+            else if (x == 10) {
+                continue
+            }
+            console.log(x)
+        }
+
+        //task9
+        let students = [
+            { name: 'sanjay', marks: 85 },
+            { name: 'chaitanya', marks: 65 },
+            { name: 'sujith', marks: 55 },
+            { name: 'shivaji', marks: 25 },
+            { name: 'raju', marks: 85 },
+            { name: 'ramesh', marks: 65 },
+            { name: 'vedang', marks: 55 },
+            { name: 'kiran', marks: 85 },
+            { name: 'chaitanya', marks: 65 },
+            { name: 'sujith', marks: 55 },
+            { name: 'shivaji', marks: 25 },
+            { name: 'manoj', marks: 25 },
+            { name: 'dilep', marks: 85 },
+            { name: 'pramod', marks: 65 },
+            { name: 'sridhar', marks: 55 },
+            { name: 'likith', marks: 25 }
+        ]
+
+        for (let i of students) {
+            let grade;
+            if (i.marks > 75) {
+                grade = 'A'
+            }
+            else if (i.marks > 50) {
+                grade = 'B'
+            }
+            else if (i.marks > 35) {
+                grade = 'B'
+            }
+            else {
+                grade = 'F'
+            }
+            console.log(i.name, grade)
+            let container = document.getElementById('container')
+            let output = `
+            <div>
+                <h1>Name: ${i.name}</h1>
+                <h1>Marks: ${i.marks}</h1>
+                <h1>Grade: ${grade}</h1>
+            </div> 
+            `
+            container.innerHTML += output
+        }
+
+    </script>
+</body>
+
+</html>
