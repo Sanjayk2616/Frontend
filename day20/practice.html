@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #details{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+        }
+        #details>div{
+            background: maroon;
+            color: beige;
+            padding: 20px;
+            margin: 10px;
+        }
+        button{
+            color: chartreuse;
+            background: black;
+            padding: 8px;
+            border: 5px solid pink;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- 
+    create a button with a function name - collectdeatails()
+    within the function take 3 inputs,output,adding to the container
+    css with grid
+    -->
+    <button onclick="collectdeatails()">Collect Details</button>
+    <div id="details"></div>
+    
+
+    <script>
+        function collectdeatails(){
+            name = prompt("Enter your name: ")
+            marks = +prompt("Enter your marks: ")
+            branch = prompt("Enter your branch")
+            console.log(name)
+            console.log(marks)
+            console.log(branch)
+
+            let d = document.getElementById('details')
+            let output = `
+            <div>
+                <h1>Name: ${name}</h1>
+                <h1>Marks: ${marks}</h1>
+                <h1>Branch: ${branch}</h1>
+            </div>
+
+            `
+            console.log(output);
+            d.innerHTML += output
+
+        }
+
+        
+        
+        
+    </script>
+</body>
+</html>
