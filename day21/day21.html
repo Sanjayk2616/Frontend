@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+       /*
+        types of functions
+        1)named functions
+        2)arrow function with simmple syntax
+        it is a conscise way of writing a functions
+          let sum = (a,b)=>{
+          return a+b
+          }
+          console.log(sum(1,2))
+
+        3)anonomous function
+          when func is defined without a function name
+        4)self invoking function(iife)
+            when a function calls automatically when the page loads
+        5)callback functions
+          when a function definition is passed to another function as an argument and later executes in the outer function
+       */
+        
+       let sum = (a,b)=>{
+        return a+b
+       }
+       console.log(sum(1,2))
+
+       //we can eliminate (),{} and return
+       let mul = a=> a*a
+       console.log(mul(5))
+
+       //anonomous
+       let div = function(a,b){
+            return a/b
+       }
+       console.log(div(5,2));
+
+       (function(){
+            alert('welcome to the webpage')
+       })()
+
+       function addtocart(a){
+        console.log("products are added to cart")
+        a(order)
+       }
+
+       function payment(b){
+        console.log("payment processed")
+        console.log("payment completed")
+        b()
+       }
+
+       function order(){
+        console.log("order placed")
+       }
+
+       addtocart(payment)
+    </script>
+</body>
+</html>
