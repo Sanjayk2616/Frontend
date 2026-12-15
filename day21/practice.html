@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div id="Details"></div>
+    
+    <script>
+        //task1
+        //Create a function greet() that displays:
+        function greet(){
+            console.log("Welcome to JavaScript")
+        }
+        greet()
+
+        //task2
+        //Create a function studentDetails(name, age, course).
+        //Display student details using template literals.
+        function studentDetails(name, age, course){
+            name = prompt("Enter your name")
+            age =+ prompt("Enter your age")
+            course = prompt("Enter your course")
+            let output = `
+                <div>
+                    <h1>Name:${name}</h1>
+                    <h1>Marks:${age}</h1>
+                    <h1>Course:${course}</h1>
+                </div>
+            `
+            let details = document.getElementById("Details")
+            details.innerHTML += output
+        }
+        studentDetails()
+
+        //task3
+        /*Create the following functions:
+            add(a, b)
+            sub(a, b)
+            mul(a, b)
+            div(a, b)
+            Return the result and display it using console.log().
+        */
+        function add(a, b){
+            a = +prompt("Enter 1st num: ")
+            b = +prompt("Enter 2nd num: ")
+            c = a+b
+            return c;
+        }
+        console.log(add())
+        
+
+        function mul(a, b){
+            a = +prompt("Enter 1st num: ")
+            b = +prompt("Enter 2nd num: ")
+            c = a * b
+            return c;
+        }
+        console.log(mul())
+        
+
+        function sub(a, b){
+            a = +prompt("Enter 1st num: ")
+            b = +prompt("Enter 2nd num: ")
+            c = a-b
+            return c;
+        }
+        console.log(sub())
+        
+
+        function div(a, b){
+            a = +prompt("Enter 1st num: ")
+            b = +prompt("Enter 2nd num: ")
+            c = a/b
+            return c;
+        }
+        console.log(div())
+        
+
+        //task4//
+
+        //square of a number
+        let square = a=>a*a
+        a = +prompt("Enter number: ")
+        console.log(square(a))
+
+        //Cube of a number.
+        let cube = a=>a**3
+        a = +prompt("Enter number: ")
+        console.log(cube(a))
+
+        //Addition of two numbers.
+        let sum = (a,b)=>{
+        return a+b
+        }
+        a = +prompt("Enter 1st num: ")
+        b = +prompt("Enter 2nd num: ")
+        console.log(sum(a,b))
+
+        //Finding the largest of two numbers
+        let max2num = (a,b)=>{
+            if(a>b){
+                return a;
+            }
+            else{
+                return b;
+            }
+        }
+        a = +prompt("Enter 1st num: ")
+        b = +prompt("Enter 2nd num: ")
+        console.log(max2num(a,b))
+
+
+        //task5
+        //Create an anonymous function assigned to a variable called welcome.
+        let welcome = function(){
+            console.log("Hello Guest");
+        };
+
+        //task6
+        //Create an IIFE that displays:
+        (function(){
+            console.log("Welcome to the JavaScript class")
+        })()
+
+        //task7
+        //Create a callback function using the following flow:
+
+        function registration(a){
+            console.log("registration succesful")
+            a(dashboard)
+        }
+
+        function login(b){
+            console.log("logged succesfully")
+            b()
+        }
+
+        function dashboard(){
+            console.log("user details")
+        }
+        registration(login)
+
+
+        //task8
+        //Create a shopping workflow:
+        function addtocart(a){
+        console.log("products are added to cart")
+        a(order)
+       }
+
+       function payment(b){
+        console.log("payment processeing")
+        b()
+       }
+
+       function order(){
+        console.log("order placed")
+       }
+
+       addtocart(payment)
+    </script>
+</body>
+</html>
