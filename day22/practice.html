@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // practice tasks
+        //Find the length of a given string.
+        s = prompt("enter name")
+        console.log(s.length)
+
+        //Print each character using a for loop.
+        t = prompt("enter string")
+        for(i of t){
+            console.log(i)
+        }
+
+        //Convert a string into uppercase.
+        u = prompt()
+        console.log(u.toUpperCase())
+
+        //Reverse a string using a loop.
+        let r = prompt()
+        let l = r.length
+        let f = ''
+        for(let i=l-1;i>=0;i--){
+          console.log(r[i]);
+          f+=r[i]
+        }
+        console.log(f); 
+
+        //Reverse a string using split(), reverse(), and join()
+        let s = prompt()
+        console.log(s.split('').reverse().join(''))
+
+        //Check whether a string is a palindrome.
+        let t = prompt()
+        let p = t.split('').reverse().join('')
+        if(p == t){
+            console.log('it is a palindrome')
+        }
+        else{
+            console.log('not a palindrome')
+        }
+    
+    </script>
+</body>
+</html>
