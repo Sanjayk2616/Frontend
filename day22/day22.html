@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+    <script>
+        /*
+        string 
+        It is a collection of characters are enclosed in '' or "" or ``
+
+        how to define a string
+        let str = 'hello world'
+        console.log(str)
+        console.log(str[0])
+        console.log(str[-1])
+
+        methods
+        1)length - specifies the length of the string
+        2)charAt - specifies the character at specified index
+        3)at     -  specifies the character at specified index along with negative indexes
+        4)charCodeAt - it specifies the ascii value at specified index
+        5)toUpperCase - converts string to upper case
+        6)toLowerCase - converts string to lower case
+        7)slice    -  it is used to extract a portion of a string
+          slice(starting index,ending index)
+        8)trim   -  it will remove the extra spaces at starting and ending
+        9)split - it will convert the string into array
+        10)reversing a string
+            console.log(str1.trim().split('').reverse().join(''))
+        11)
+        */
+
+        let str = 'hello world'
+        str[0] = 'z'//string is immutable
+        console.log(str)//hello world
+        console.log(str[0])//h
+        console.log(str[-1])//undefined
+        console.log(str.length)
+        console.log(str.charAt(0))
+        console.log(str.charAt(4))//o
+        console.log(str.at(-1))//d
+        console.log(str.at(-3))//r
+        console.log(str.charCodeAt(1))//101
+        console.log(String.fromCharCode(189))
+        console.log(String.fromCharCode(65))//A
+        console.log(str.toUpperCase())//HELLO WORLD
+        console.log(str.toLowerCase())//hello world
+
+        console.log(str.slice(4,8))//o wo
+        console.log(str.slice(8))//rld
+        console.log(str.slice(-6))// world
+
+        let str1 = '     javascript is amazing        '
+        console.log(str1.trim())
+        console.log(str1.trim().split(''))//['j', 'a', 'v', 'a', 's', 'c', 'r', 'i', 'p', 't', ' ', 'i', 's', ' ', 'a', 'm', 'a', 'z', 'i', 'n', 'g']
+        console.log(str1.trim().split(' '))// ['javascript', 'is', 'amazing']
+        console.log(str1.trim().split('a'))//['j', 'v', 'script is ', 'm', 'zing']
+        console.log(str1.trim().split('').reverse().join(''))//reverse a string //gnizama si tpircsavaj
+
+        let name = 'sanjay'
+        let city = 'vizag'
+        console.log(name.concat(" ",city))
+        console.log(name.repeat(5))
+        console.log(str1.replace('javascript','react'))
+
+        /*
+        search methods
+        1)index of  -   it use dto find the index of a particular character
+        2)includes  -   it will check whether the particular 
+        */ 
+        console.log(name.indexOf('j'))
+        console.log(name.indexOf('y'))
+        console.log(str1.includes('java script'))
+        console.log(str1.includes('amazing'))
+
+        function ispalindrome(str){
+            let str2 = str.split('').reverse().join('')
+            console.log(str == str2)
+        }
+        ispalindrome('mom')
+        ispalindrome('sanjay')
+
+        let c = 0
+        for(let i of str2.trim()){
+            if('aeiou'.includes(i)){
+                c++
+            }
+        }
+        console.log('vowels count',c)
+
+    </script>
+</body>
+</html>
