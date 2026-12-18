@@ -114,7 +114,11 @@
             <input id="cpassword" type="text" placeholder="confirm your password">
             <small id="cpassworderror"></small>
         </div>
-
+        <div class="form-group">
+            <label for="">Mobile Number</label>
+            <input id="number" type="number" placeholder="enter your number">
+            <small id="numbererror"></small>
+        </div>
         
         <button type="submit">submit</button>
         
@@ -124,7 +128,7 @@
     </form>
     <script>
         let registerform = document.getElementById('registerform')
-        registrationform.onsubmit = function (e) {
+        registerform.onsubmit = function (e) {
             e.preventDefault()
 
 
@@ -132,16 +136,18 @@
             let mail = document.getElementById('mail')
             let password = document.getElementById('password')
             let cpassword = document.getElementById('cpassword')
+            let number = document.getElementById('number')
 
             let nameerror = document.getElementById('nameerror')
             let mailerror = document.getElementById('mailerror')
             let passworderror = document.getElementById('passworderror')
             let cpassworderror = document.getElementById('cpassworderror')
+            let numbererror = document.getElementById('numbererror')
 
             let success = document.getElementById('successmessage')
 
             let isvalid = true
-            if(name.values == ''){
+            if(name.value == ''){
                 nameerror.innerHTML = 'Name is required'
                 isvalid = false
             }
@@ -153,18 +159,26 @@
                 isvalid = false
             }
 
-            if(!password.value.match(password)){
+            if(!password.value.match(passwordpattern)){
                 passworderror.innerHTML = "Password must contain uppercase,number,special and minimum 8 characters"
                 isvalid = false
             }
 
             if(password.value != cpassword.value){
-                cpassword.innerHTML = 'password is not matching'
+                cpassworderror.innerHTML = 'password is not matching'
+                isvalid = false
             }
+
+            numberpattern = /[0-9]{10}/
+            if(!number.value.match(numberpattern)){
+                numbererror.innerHTML = "Enter the coorrect mobile number"
+                isvalid = false
+            }
+
 
             if(isvalid){
                 success.innerHTML = 'Form submitted succesfully'
-            }
+            }  
         }
     </script>
 
