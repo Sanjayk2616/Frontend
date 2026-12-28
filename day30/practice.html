@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+       
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <h1 id="name">Name</h1>
+        <div id="instructions"></div>
+        <div id="ingredients"></div>
+    </div>
+    <script>
+        async function getapidata(){
+            let random = Math.round(Math.random()*100)
+            let url = `https://dummyjson.com/recipes/${random}`
+            let res = await fetch(url)
+            let finalres = await res.json()
+            console.log(finalres)
+            let name = document.getElementById('name')
+            let instructions = document.getElementById('instructions')
+            let ingredients = document.getElementById('ingredients')
+            name.innerHTML = finalres.name
+            for(let i = 0;i <= length(finalres.instructions);i++){
+            instructions.innerHTML = finalres.instructions[i]
+            }
+            ingredients.innerHTML = finalres.ingredients
+        }
+        getapidata()
+    </script>
+</body>
+</html>
+</body>
+</html>

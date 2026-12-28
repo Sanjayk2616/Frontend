@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        /*
+        asynchronous js
+        synchronous js
+        callback functions
+        promises
+        it is a object that represents the eventual completion or failure of an asynchronous operation
+
+        promise had three states
+        1)fulfilled
+        2)rejected
+        3)pending
+
+        1)creating promise
+            let val = 10
+            let prom = new Promise((res,rej)=>{
+                if(val == 10){
+                    res("promise is resolved")
+                }
+                else{
+                    rej("Promise is rejected")
+                }
+            })
+
+            prom.then((res)=>{console.log(res)})
+                .catch((err)=>{console.log(err)})
+        
+        how to consume promise
+        1).then .catch
+        2)async await
+
+        fetch() - it is used to make an api call
+    */
+
+        let apilink = 'https://fakestoreapi.com/products'
+
+        fetch(apilink)
+        .then((res)=>res.json())
+        .then((res)=>console.log(res))
+        .catch((err)=>console.log(err))
+
+        async function getapidata(){
+            try{
+                let res = await fetch(apilink)
+                let finalres = await res.json()
+                console.log(finalres)
+            }
+            catch{
+                console.log(err)
+            }
+        }
+        getapidata()
+    </script>   
+</body>
+</html>
